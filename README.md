@@ -1,16 +1,28 @@
-# tugassatu
+# TOEFL Results Layout
 
-A new Flutter project.
+A single-page Flutter app that shows sample TOEFL results and test history. It was built to practice basic layouts.
+
+## Features
+
+- Welcome section with a name and profile photo
+- Pass status card with Listening, Structure, and Reading scores
+- Test history list using `ListView.builder`
+
+## Tech Stack
+
+- Flutter (Dart SDK 2.18 up to, but not including, 3.0)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Prerequisites: Flutter with a compatible Dart SDK.
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+git clone https://github.com/rifkihariyanto25/Simple-layout-2.1.git
+cd Simple-layout-2.1
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Notes
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- All test data is sample data written directly in `lib/main.dart`.
