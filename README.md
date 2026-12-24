@@ -17,8 +17,8 @@ A single-page Flutter app that shows sample TOEFL results and test history. It w
 Prerequisites: Flutter with a compatible Dart SDK.
 
 ```bash
-git clone https://github.com/rifkihariyanto25/Simple-layout-2.1.git
-cd Simple-layout-2.1
+git clone https://github.com/rifkihariyanto25/flutter-toefl-layout.git
+cd flutter-toefl-layout
 flutter pub get
 flutter run
 ```
