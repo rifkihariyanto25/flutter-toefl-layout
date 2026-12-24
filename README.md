@@ -26,3 +26,7 @@ flutter run
 ## Notes
 
 - All test data is sample data written directly in `lib/main.dart`.
+
+## License
+
+Copyright (c) 2025 Rifki Aditya Hariyanto. All rights reserved. See [LICENSE](LICENSE).
